@@ -337,6 +337,10 @@
         <module>issue332</module>
         <module>issue334</module>
         <module>issue335</module>
+        <module>issue337</module>
+        <module>spring-imports</module>
+        <module>issue338</module>
+        <module>issue336</module>
     </modules>
 
 </project>
