@@ -1,0 +1,1010 @@
+java.version=1.4.2_19 java.vendor=Sun Microsystems Inc. java.vm.name=Java HotSpot(TM) Client VM java.vm.version=1.4.2_19-b04 os.arch=i386 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=604505/10000000 notified=302260 interrupted=302245 lost=0
+20 s: rounds=1144853/10000000 notified=572432 interrupted=572421 lost=0
+30 s: rounds=1680437/10000000 notified=840224 interrupted=840213 lost=0
+40 s: rounds=2218649/10000000 notified=1109330 interrupted=1109319 lost=0
+50 s: rounds=2758258/10000000 notified=1379136 interrupted=1379122 lost=0
+60 s: rounds=3295458/10000000 notified=1647736 interrupted=1647722 lost=0
+70 s: rounds=3828927/10000000 notified=1914470 interrupted=1914457 lost=0
+80 s: rounds=4369897/10000000 notified=2184955 interrupted=2184942 lost=0
+90 s: rounds=4909559/10000000 notified=2454786 interrupted=2454773 lost=0
+100 s: rounds=5446455/10000000 notified=2723233 interrupted=2723222 lost=0
+110 s: rounds=6010768/10000000 notified=3005387 interrupted=3005381 lost=0
+120 s: rounds=6551838/10000000 notified=3275925 interrupted=3275913 lost=0
+130 s: rounds=7097331/10000000 notified=3548670 interrupted=3548661 lost=0
+140 s: rounds=7636785/10000000 notified=3818398 interrupted=3818387 lost=0
+150 s: rounds=8174296/10000000 notified=4087154 interrupted=4087142 lost=0
+160 s: rounds=8723683/10000000 notified=4361848 interrupted=4361835 lost=0
+170 s: rounds=9276861/10000000 notified=4638436 interrupted=4638425 lost=0
+180 s: rounds=9857357/10000000 notified=4928683 interrupted=4928674 lost=0
+RESULT java.vm.version=1.4.2_19-b04 rounds=10000000 notified=5000005 interrupted=4999995 lost=0 seconds=182 roundsPerSecond=54814
+java.version=1.5.0_22 java.vendor=Sun Microsystems Inc. java.vm.name=Java HotSpot(TM) Server VM java.vm.version=1.5.0_22-b03 os.arch=i386 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=601183/10000000 notified=300604 interrupted=300579 lost=0
+20 s: rounds=1271829/10000000 notified=635926 interrupted=635903 lost=0
+30 s: rounds=1901989/10000000 notified=951010 interrupted=950979 lost=0
+40 s: rounds=2460569/10000000 notified=1230299 interrupted=1230270 lost=0
+50 s: rounds=3056923/10000000 notified=1528472 interrupted=1528451 lost=0
+60 s: rounds=3653975/10000000 notified=1826997 interrupted=1826978 lost=0
+70 s: rounds=4197281/10000000 notified=2098651 interrupted=2098630 lost=0
+80 s: rounds=4720996/10000000 notified=2360512 interrupted=2360484 lost=0
+90 s: rounds=5317397/10000000 notified=2658709 interrupted=2658688 lost=0
+100 s: rounds=5939021/10000000 notified=2969525 interrupted=2969496 lost=0
+110 s: rounds=6563482/10000000 notified=3281753 interrupted=3281729 lost=0
+120 s: rounds=7179554/10000000 notified=3589785 interrupted=3589769 lost=0
+130 s: rounds=7795297/10000000 notified=3897657 interrupted=3897640 lost=0
+140 s: rounds=8407554/10000000 notified=4203789 interrupted=4203765 lost=0
+150 s: rounds=9030480/10000000 notified=4515252 interrupted=4515228 lost=0
+160 s: rounds=9614383/10000000 notified=4807206 interrupted=4807177 lost=0
+RESULT java.vm.version=1.5.0_22-b03 rounds=10000000 notified=5000015 interrupted=4999985 lost=0 seconds=166 roundsPerSecond=60066
+java.version=1.6.0-119 java.vendor=Azul Systems, Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=23.77-b119 os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+LOST NOTIFICATION in round 140636: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 233012: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 242949: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 280893: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 287733: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 394319: W1 threw InterruptedException, W2 still waiting 1s after notify()
+10 s: rounds=444784/10000000 notified=222437 interrupted=222347 lost=6
+LOST NOTIFICATION in round 516094: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 523185: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 531576: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 536853: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 540939: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 559093: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 635909: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 711247: W1 threw InterruptedException, W2 still waiting 1s after notify()
+20 s: rounds=711247/10000000 notified=355664 interrupted=355583 lost=14
+LOST NOTIFICATION in round 712318: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 797332: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 804020: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 806635: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 945070: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 954694: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 980213: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 981229: W1 threw InterruptedException, W2 still waiting 1s after notify()
+30 s: rounds=981229/10000000 notified=490658 interrupted=490571 lost=22
+LOST NOTIFICATION in round 984943: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1038860: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1046097: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1074760: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1075770: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1116636: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1118828: W1 threw InterruptedException, W2 still waiting 1s after notify()
+40 s: rounds=1326568/10000000 notified=663330 interrupted=663238 lost=29
+LOST NOTIFICATION in round 1344206: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1361609: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1460760: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1461678: W1 threw InterruptedException, W2 still waiting 1s after notify()
+50 s: rounds=1963389/10000000 notified=981757 interrupted=981632 lost=33
+60 s: rounds=2980790/10000000 notified=1490457 interrupted=1490333 lost=33
+LOST NOTIFICATION in round 3591563: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3600115: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3610586: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3658038: W1 threw InterruptedException, W2 still waiting 1s after notify()
+71 s: rounds=3658038/10000000 notified=1829056 interrupted=1828982 lost=37
+LOST NOTIFICATION in round 3664717: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3671398: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3675318: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3676281: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3681168: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3796083: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3861605: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3931444: W1 threw InterruptedException, W2 still waiting 1s after notify()
+82 s: rounds=3931444/10000000 notified=1965759 interrupted=1965685 lost=45
+LOST NOTIFICATION in round 3942143: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4063350: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4070780: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4072105: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4082861: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4187110: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4247357: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4248254: W1 threw InterruptedException, W2 still waiting 1s after notify()
+92 s: rounds=4248254/10000000 notified=2124167 interrupted=2124087 lost=53
+LOST NOTIFICATION in round 4252589: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4256705: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4270168: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4292175: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4325019: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4352881: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4424599: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4427814: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4439378: W1 threw InterruptedException, W2 still waiting 1s after notify()
+103 s: rounds=4439378/10000000 notified=2219731 interrupted=2219647 lost=62
+LOST NOTIFICATION in round 4443338: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4447214: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4470260: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4523906: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4593386: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4602254: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4630206: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4692861: W1 threw InterruptedException, W2 still waiting 1s after notify()
+113 s: rounds=4692861/10000000 notified=2346470 interrupted=2346391 lost=70
+LOST NOTIFICATION in round 4701672: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4739866: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4744354: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4749855: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4750721: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4787882: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4927941: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4953334: W1 threw InterruptedException, W2 still waiting 1s after notify()
+124 s: rounds=4953334/10000000 notified=2476708 interrupted=2476626 lost=78
+LOST NOTIFICATION in round 5048031: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5056092: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5056253: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5070523: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5073307: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5074672: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5083983: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5090392: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5095890: W1 threw InterruptedException, W2 still waiting 1s after notify()
+134 s: rounds=5095890/10000000 notified=2547986 interrupted=2547904 lost=87
+LOST NOTIFICATION in round 5101112: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5105533: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5212850: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5231254: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5293109: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5389850: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5390552: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5399566: W1 threw InterruptedException, W2 still waiting 1s after notify()
+145 s: rounds=5399566/10000000 notified=2699825 interrupted=2699741 lost=95
+LOST NOTIFICATION in round 5495290: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5545301: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5549587: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5552575: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5557614: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5560714: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5563906: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5595862: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5597943: W1 threw InterruptedException, W2 still waiting 1s after notify()
+155 s: rounds=5597943/10000000 notified=2799012 interrupted=2798931 lost=104
+LOST NOTIFICATION in round 5607701: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5792496: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5848040: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5909509: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5910871: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5961683: W1 threw InterruptedException, W2 still waiting 1s after notify()
+165 s: rounds=6028892/10000000 notified=3014489 interrupted=3014403 lost=110
+LOST NOTIFICATION in round 6082562: W1 threw InterruptedException, W2 still waiting 1s after notify()
+175 s: rounds=6986592/10000000 notified=3493378 interrupted=3493214 lost=111
+LOST NOTIFICATION in round 7449848: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7451597: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7733072: W1 threw InterruptedException, W2 still waiting 1s after notify()
+185 s: rounds=7741368/10000000 notified=3870729 interrupted=3870639 lost=114
+LOST NOTIFICATION in round 7853690: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7988882: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8153548: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8160157: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8387580: W1 threw InterruptedException, W2 still waiting 1s after notify()
+196 s: rounds=8387580/10000000 notified=4193837 interrupted=4193743 lost=119
+LOST NOTIFICATION in round 8457323: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8520029: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8548405: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8645640: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8650206: W1 threw InterruptedException, W2 still waiting 1s after notify()
+206 s: rounds=8922147/10000000 notified=4461120 interrupted=4461027 lost=124
+LOST NOTIFICATION in round 8933610: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9226762: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9231996: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9233022: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9246726: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9296071: W1 threw InterruptedException, W2 still waiting 1s after notify()
+216 s: rounds=9363268/10000000 notified=4681677 interrupted=4681591 lost=130
+LOST NOTIFICATION in round 9405873: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=23.77-b119 rounds=10000000 notified=5000096 interrupted=4999904 lost=131 seconds=223 roundsPerSecond=44677  <-- forbidden by JLS 17.2.4
+java.version=1.7.0_352 java.vendor=Azul Systems, Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=24.352-b01 os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=1015062/10000000 notified=507574 interrupted=507488 lost=0
+LOST NOTIFICATION in round 1063216: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1184419: W1 threw InterruptedException, W2 still waiting 1s after notify()
+20 s: rounds=1871339/10000000 notified=935742 interrupted=935597 lost=2
+30 s: rounds=2892964/10000000 notified=1446550 interrupted=1446414 lost=2
+LOST NOTIFICATION in round 2907603: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3435559: W1 threw InterruptedException, W2 still waiting 1s after notify()
+40 s: rounds=3700450/10000000 notified=1850303 interrupted=1850147 lost=4
+50 s: rounds=4765381/10000000 notified=2382734 interrupted=2382647 lost=4
+LOST NOTIFICATION in round 5017944: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5160673: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5242448: W1 threw InterruptedException, W2 still waiting 1s after notify()
+60 s: rounds=5521337/10000000 notified=2760765 interrupted=2760572 lost=7
+70 s: rounds=6537310/10000000 notified=3268694 interrupted=3268616 lost=7
+LOST NOTIFICATION in round 7425558: W1 threw InterruptedException, W2 still waiting 1s after notify()
+80 s: rounds=7509086/10000000 notified=3754586 interrupted=3754500 lost=8
+LOST NOTIFICATION in round 8478292: W1 threw InterruptedException, W2 still waiting 1s after notify()
+90 s: rounds=8481978/10000000 notified=4241061 interrupted=4240917 lost=9
+LOST NOTIFICATION in round 9165196: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9274043: W1 threw InterruptedException, W2 still waiting 1s after notify()
+100 s: rounds=9318063/10000000 notified=4659077 interrupted=4658986 lost=11
+LOST NOTIFICATION in round 9755544: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=24.352-b01 rounds=10000000 notified=5000069 interrupted=4999931 lost=12 seconds=107 roundsPerSecond=92716  <-- forbidden by JLS 17.2.4
+java.version=1.8.0_514 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=25.514-b01 os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+LOST NOTIFICATION in round 17936: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 24919: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 48639: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 54182: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 137929: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 140094: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 143769: W1 threw InterruptedException, W2 still waiting 1s after notify()
+10 s: rounds=286162/10000000 notified=143130 interrupted=143032 lost=7
+LOST NOTIFICATION in round 376804: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 378739: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 485939: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 490841: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 491324: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 491419: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 496201: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 496936: W1 threw InterruptedException, W2 still waiting 1s after notify()
+20 s: rounds=496936/10000000 notified=248507 interrupted=248429 lost=15
+LOST NOTIFICATION in round 497835: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 498570: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 498819: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 501404: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 501868: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 502098: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 510038: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 549307: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 620318: W1 threw InterruptedException, W2 still waiting 1s after notify()
+30 s: rounds=620318/10000000 notified=310198 interrupted=310120 lost=24
+LOST NOTIFICATION in round 664172: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 664534: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 681115: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 681656: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 683044: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 735477: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 744631: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 746486: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 746966: W1 threw InterruptedException, W2 still waiting 1s after notify()
+40 s: rounds=746966/10000000 notified=373520 interrupted=373446 lost=33
+LOST NOTIFICATION in round 749487: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 749672: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 750279: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 750792: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 758532: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 769763: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 796620: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 846282: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 872869: W1 threw InterruptedException, W2 still waiting 1s after notify()
+50 s: rounds=872869/10000000 notified=436475 interrupted=436394 lost=42
+LOST NOTIFICATION in round 872985: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 873086: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 973490: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1009489: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1095046: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1191599: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1215285: W1 threw InterruptedException, W2 still waiting 1s after notify()
+61 s: rounds=1215285/10000000 notified=607683 interrupted=607602 lost=49
+LOST NOTIFICATION in round 1218318: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1223171: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1314185: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1393746: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1504690: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1526438: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1527635: W1 threw InterruptedException, W2 still waiting 1s after notify()
+71 s: rounds=1527635/10000000 notified=763858 interrupted=763777 lost=56
+LOST NOTIFICATION in round 1568413: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1643543: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1659313: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1660597: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1697871: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1698248: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1842882: W1 threw InterruptedException, W2 still waiting 1s after notify()
+81 s: rounds=1842882/10000000 notified=921480 interrupted=921402 lost=63
+LOST NOTIFICATION in round 1849962: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1867007: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1869537: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1938055: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2251763: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2258430: W1 threw InterruptedException, W2 still waiting 1s after notify()
+91 s: rounds=2258430/10000000 notified=1129255 interrupted=1129175 lost=69
+LOST NOTIFICATION in round 2287419: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2289769: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2291935: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2349315: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2351198: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2351393: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2351992: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2352611: W1 threw InterruptedException, W2 still waiting 1s after notify()
+101 s: rounds=2457169/10000000 notified=1228627 interrupted=1228542 lost=77
+LOST NOTIFICATION in round 2460268: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2479861: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2488882: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2489440: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2490637: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2697206: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2743630: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2750223: W1 threw InterruptedException, W2 still waiting 1s after notify()
+112 s: rounds=2750223/10000000 notified=1375153 interrupted=1375070 lost=85
+LOST NOTIFICATION in round 2757829: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3047029: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3052798: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3053499: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3154481: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3156420: W1 threw InterruptedException, W2 still waiting 1s after notify()
+122 s: rounds=3162815/10000000 notified=1581448 interrupted=1581367 lost=91
+LOST NOTIFICATION in round 3163613: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3179601: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3188134: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3188407: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3191612: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3192303: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3193545: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3197512: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3209188: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3238332: W1 threw InterruptedException, W2 still waiting 1s after notify()
+133 s: rounds=3238332/10000000 notified=1619213 interrupted=1619119 lost=101
+LOST NOTIFICATION in round 3238584: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3238896: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3244845: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3249231: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3251335: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3269250: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3283593: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3285088: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3286667: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3297874: W1 threw InterruptedException, W2 still waiting 1s after notify()
+144 s: rounds=3297874/10000000 notified=1648977 interrupted=1648897 lost=111
+LOST NOTIFICATION in round 3361784: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3364820: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3365029: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3436146: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3441202: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3441444: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3593644: W1 threw InterruptedException, W2 still waiting 1s after notify()
+154 s: rounds=3605401/10000000 notified=1802744 interrupted=1802657 lost=118
+LOST NOTIFICATION in round 3669989: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3671123: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3720927: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3818640: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3818710: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3818849: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3829343: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3831545: W1 threw InterruptedException, W2 still waiting 1s after notify()
+164 s: rounds=3831545/10000000 notified=1915814 interrupted=1915731 lost=126
+LOST NOTIFICATION in round 3831895: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3928136: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3929818: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3935769: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3978469: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3985408: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4012085: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4012844: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4016415: W1 threw InterruptedException, W2 still waiting 1s after notify()
+175 s: rounds=4016415/10000000 notified=2008248 interrupted=2008167 lost=135
+185 s: rounds=5003066/10000000 notified=2501617 interrupted=2501449 lost=135
+195 s: rounds=5964151/10000000 notified=2982154 interrupted=2981997 lost=135
+LOST NOTIFICATION in round 6373850: W1 threw InterruptedException, W2 still waiting 1s after notify()
+205 s: rounds=6813351/10000000 notified=3406755 interrupted=3406596 lost=136
+LOST NOTIFICATION in round 7713241: W1 threw InterruptedException, W2 still waiting 1s after notify()
+215 s: rounds=7713241/10000000 notified=3856656 interrupted=3856585 lost=137
+225 s: rounds=8700315/10000000 notified=4350219 interrupted=4350096 lost=137
+235 s: rounds=9643152/10000000 notified=4821639 interrupted=4821513 lost=137
+LOST NOTIFICATION in round 9909260: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=25.514-b01 rounds=10000000 notified=5000065 interrupted=4999935 lost=138 seconds=240 roundsPerSecond=41590  <-- forbidden by JLS 17.2.4
+java.version=11.0.33.1 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=11.0.33.1+1-LTS os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=1002379/10000000 notified=501254 interrupted=501125 lost=0
+20 s: rounds=1991992/10000000 notified=996057 interrupted=995935 lost=0
+30 s: rounds=2881128/10000000 notified=1440628 interrupted=1440500 lost=0
+40 s: rounds=3790479/10000000 notified=1895303 interrupted=1895176 lost=0
+LOST NOTIFICATION in round 4549721: W1 threw InterruptedException, W2 still waiting 1s after notify()
+50 s: rounds=4596311/10000000 notified=2298236 interrupted=2298075 lost=1
+60 s: rounds=5559094/10000000 notified=2779613 interrupted=2779481 lost=1
+LOST NOTIFICATION in round 5646331: W1 threw InterruptedException, W2 still waiting 1s after notify()
+70 s: rounds=6358501/10000000 notified=3179314 interrupted=3179187 lost=2
+80 s: rounds=7231722/10000000 notified=3615894 interrupted=3615828 lost=2
+90 s: rounds=8195740/10000000 notified=4097931 interrupted=4097809 lost=2
+100 s: rounds=9173061/10000000 notified=4586570 interrupted=4586491 lost=2
+LOST NOTIFICATION in round 9370191: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9387969: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9393463: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9399890: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9408496: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9411346: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9433608: W1 threw InterruptedException, W2 still waiting 1s after notify()
+110 s: rounds=9495771/10000000 notified=4747927 interrupted=4747844 lost=9
+LOST NOTIFICATION in round 9499319: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9505959: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9506796: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9575691: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9589078: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9592622: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9655437: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9730509: W1 threw InterruptedException, W2 still waiting 1s after notify()
+120 s: rounds=9730509/10000000 notified=4865275 interrupted=4865234 lost=17
+LOST NOTIFICATION in round 9731567: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9732364: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9742066: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9906430: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=11.0.33.1+1-LTS rounds=10000000 notified=5000041 interrupted=4999959 lost=21 seconds=126 roundsPerSecond=78925  <-- forbidden by JLS 17.2.4
+java.version=12.0.2 java.vendor=Azul Systems, Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=12.0.2+3 os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=877535/10000000 notified=438832 interrupted=438703 lost=0
+20 s: rounds=1743626/10000000 notified=871877 interrupted=871749 lost=0
+30 s: rounds=2628693/10000000 notified=1314425 interrupted=1314268 lost=0
+40 s: rounds=3510413/10000000 notified=1755273 interrupted=1755140 lost=0
+50 s: rounds=4405148/10000000 notified=2202651 interrupted=2202497 lost=0
+60 s: rounds=5305676/10000000 notified=2652910 interrupted=2652766 lost=0
+70 s: rounds=6203066/10000000 notified=3101590 interrupted=3101476 lost=0
+80 s: rounds=7115758/10000000 notified=3557938 interrupted=3557820 lost=0
+90 s: rounds=8021045/10000000 notified=4010585 interrupted=4010460 lost=0
+100 s: rounds=8941489/10000000 notified=4470806 interrupted=4470683 lost=0
+LOST NOTIFICATION in round 9492395: W1 threw InterruptedException, W2 still waiting 1s after notify()
+110 s: rounds=9724173/10000000 notified=4862176 interrupted=4861997 lost=1
+RESULT java.vm.version=12.0.2+3 rounds=10000000 notified=5000032 interrupted=4999968 lost=1 seconds=113 roundsPerSecond=88381  <-- forbidden by JLS 17.2.4
+java.version=13.0.14 java.vendor=Azul Systems, Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=13.0.14+5-MTS os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=861855/10000000 notified=430995 interrupted=430860 lost=0
+LOST NOTIFICATION in round 1697970: W1 threw InterruptedException, W2 still waiting 1s after notify()
+20 s: rounds=1697970/10000000 notified=849023 interrupted=848947 lost=1
+30 s: rounds=2564797/10000000 notified=1282469 interrupted=1282328 lost=1
+40 s: rounds=3553689/10000000 notified=1776907 interrupted=1776782 lost=1
+50 s: rounds=4515496/10000000 notified=2257819 interrupted=2257677 lost=1
+60 s: rounds=5494307/10000000 notified=2747223 interrupted=2747084 lost=1
+LOST NOTIFICATION in round 5894286: W1 threw InterruptedException, W2 still waiting 1s after notify()
+70 s: rounds=6356303/10000000 notified=3178217 interrupted=3178086 lost=2
+LOST NOTIFICATION in round 6879230: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6958994: W1 threw InterruptedException, W2 still waiting 1s after notify()
+80 s: rounds=7158707/10000000 notified=3579394 interrupted=3579313 lost=4
+90 s: rounds=8115339/10000000 notified=4057735 interrupted=4057604 lost=4
+LOST NOTIFICATION in round 8698653: W1 threw InterruptedException, W2 still waiting 1s after notify()
+100 s: rounds=8997605/10000000 notified=4498845 interrupted=4498760 lost=5
+LOST NOTIFICATION in round 9181298: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9424286: W1 threw InterruptedException, W2 still waiting 1s after notify()
+110 s: rounds=9839735/10000000 notified=4919950 interrupted=4919785 lost=7
+RESULT java.vm.version=13.0.14+5-MTS rounds=10000000 notified=5000068 interrupted=4999932 lost=7 seconds=112 roundsPerSecond=89021  <-- forbidden by JLS 17.2.4
+java.version=14.0.2 java.vendor=Azul Systems, Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=14.0.2+12 os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=963911/10000000 notified=482003 interrupted=481908 lost=0
+20 s: rounds=1886839/10000000 notified=943481 interrupted=943358 lost=0
+30 s: rounds=2805346/10000000 notified=1402732 interrupted=1402614 lost=0
+LOST NOTIFICATION in round 3222596: W1 threw InterruptedException, W2 still waiting 1s after notify()
+40 s: rounds=3642287/10000000 notified=1821191 interrupted=1821096 lost=1
+50 s: rounds=4593315/10000000 notified=2296722 interrupted=2296593 lost=1
+60 s: rounds=5587405/10000000 notified=2793768 interrupted=2793637 lost=1
+70 s: rounds=6494067/10000000 notified=3247102 interrupted=3246965 lost=1
+80 s: rounds=7364317/10000000 notified=3682249 interrupted=3682068 lost=1
+90 s: rounds=8247100/10000000 notified=4123613 interrupted=4123487 lost=1
+100 s: rounds=9136253/10000000 notified=4568187 interrupted=4568066 lost=1
+RESULT java.vm.version=14.0.2+12 rounds=10000000 notified=5000063 interrupted=4999937 lost=1 seconds=109 roundsPerSecond=90938  <-- forbidden by JLS 17.2.4
+java.version=15.0.10 java.vendor=Azul Systems, Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=15.0.10+5-MTS os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+LOST NOTIFICATION in round 237380: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 238052: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 328534: W1 threw InterruptedException, W2 still waiting 1s after notify()
+10 s: rounds=655813/10000000 notified=327982 interrupted=327831 lost=3
+20 s: rounds=1568204/10000000 notified=784168 interrupted=784036 lost=3
+30 s: rounds=2542961/10000000 notified=1271547 interrupted=1271414 lost=3
+40 s: rounds=3476174/10000000 notified=1738153 interrupted=1738021 lost=3
+50 s: rounds=4398688/10000000 notified=2199410 interrupted=2199278 lost=3
+60 s: rounds=5347662/10000000 notified=2673900 interrupted=2673762 lost=3
+70 s: rounds=6304567/10000000 notified=3152360 interrupted=3152207 lost=3
+LOST NOTIFICATION in round 6710741: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6725555: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6760651: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6767182: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6768511: W1 threw InterruptedException, W2 still waiting 1s after notify()
+80 s: rounds=6796886/10000000 notified=3398488 interrupted=3398398 lost=8
+LOST NOTIFICATION in round 6825468: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6885280: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7295550: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7295741: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7300646: W1 threw InterruptedException, W2 still waiting 1s after notify()
+90 s: rounds=7300646/10000000 notified=3650366 interrupted=3650280 lost=13
+LOST NOTIFICATION in round 7745865: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7875082: W1 threw InterruptedException, W2 still waiting 1s after notify()
+100 s: rounds=8080354/10000000 notified=4040222 interrupted=4040132 lost=15
+LOST NOTIFICATION in round 8496583: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8765399: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8848575: W1 threw InterruptedException, W2 still waiting 1s after notify()
+111 s: rounds=8848575/10000000 notified=4424328 interrupted=4424247 lost=18
+LOST NOTIFICATION in round 8890364: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8934091: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8957032: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8995254: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9123323: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9128297: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9136966: W1 threw InterruptedException, W2 still waiting 1s after notify()
+121 s: rounds=9140401/10000000 notified=4570243 interrupted=4570158 lost=25
+LOST NOTIFICATION in round 9263386: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9284592: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9287222: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9291739: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9318700: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9446387: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9446987: W1 threw InterruptedException, W2 still waiting 1s after notify()
+131 s: rounds=9446987/10000000 notified=4723534 interrupted=4723453 lost=32
+LOST NOTIFICATION in round 9450678: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9839359: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9840520: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9864506: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9873420: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9874675: W1 threw InterruptedException, W2 still waiting 1s after notify()
+141 s: rounds=9874675/10000000 notified=4937378 interrupted=4937297 lost=38
+LOST NOTIFICATION in round 9974373: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9998824: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=15.0.10+5-MTS rounds=10000000 notified=5000051 interrupted=4999949 lost=40 seconds=144 roundsPerSecond=69089  <-- forbidden by JLS 17.2.4
+java.version=16.0.2 java.vendor=Azul Systems, Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=16.0.2+7 os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+LOST NOTIFICATION in round 803373: W1 threw InterruptedException, W2 still waiting 1s after notify()
+10 s: rounds=803373/10000000 notified=401727 interrupted=401646 lost=1
+LOST NOTIFICATION in round 837161: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 843015: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 888243: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 938871: W1 threw InterruptedException, W2 still waiting 1s after notify()
+20 s: rounds=1308564/10000000 notified=654332 interrupted=654232 lost=5
+30 s: rounds=2136557/10000000 notified=1068313 interrupted=1068244 lost=5
+40 s: rounds=2936645/10000000 notified=1468383 interrupted=1468262 lost=5
+50 s: rounds=3717033/10000000 notified=1858579 interrupted=1858454 lost=5
+LOST NOTIFICATION in round 4150201: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4230456: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4234818: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4234886: W1 threw InterruptedException, W2 still waiting 1s after notify()
+61 s: rounds=4234886/10000000 notified=2117483 interrupted=2117403 lost=9
+71 s: rounds=5028954/10000000 notified=2514497 interrupted=2514457 lost=9
+LOST NOTIFICATION in round 5784437: W1 threw InterruptedException, W2 still waiting 1s after notify()
+81 s: rounds=5784437/10000000 notified=2892256 interrupted=2892181 lost=10
+LOST NOTIFICATION in round 5817026: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5961845: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6070743: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6082248: W1 threw InterruptedException, W2 still waiting 1s after notify()
+91 s: rounds=6338359/10000000 notified=3169237 interrupted=3169122 lost=14
+101 s: rounds=7323225/10000000 notified=3661672 interrupted=3661553 lost=14
+111 s: rounds=8234571/10000000 notified=4117345 interrupted=4117226 lost=14
+121 s: rounds=9047870/10000000 notified=4523981 interrupted=4523889 lost=14
+LOST NOTIFICATION in round 9706714: W1 threw InterruptedException, W2 still waiting 1s after notify()
+131 s: rounds=9784279/10000000 notified=4892168 interrupted=4892111 lost=15
+RESULT java.vm.version=16.0.2+7 rounds=10000000 notified=5000090 interrupted=4999910 lost=15 seconds=134 roundsPerSecond=74372  <-- forbidden by JLS 17.2.4
+java.version=17.0.21.1 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=17.0.21.1+2-LTS os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+LOST NOTIFICATION in round 26021: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 51871: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 81094: W1 threw InterruptedException, W2 still waiting 1s after notify()
+10 s: rounds=588270/10000000 notified=294195 interrupted=294075 lost=3
+LOST NOTIFICATION in round 1045565: W1 threw InterruptedException, W2 still waiting 1s after notify()
+20 s: rounds=1348728/10000000 notified=674412 interrupted=674316 lost=4
+30 s: rounds=2398854/10000000 notified=1199485 interrupted=1199369 lost=4
+40 s: rounds=3214648/10000000 notified=1607391 interrupted=1607257 lost=4
+50 s: rounds=4022161/10000000 notified=2011155 interrupted=2011006 lost=4
+60 s: rounds=4845767/10000000 notified=2422943 interrupted=2422824 lost=4
+70 s: rounds=5678043/10000000 notified=2839083 interrupted=2838960 lost=4
+80 s: rounds=6492322/10000000 notified=3246229 interrupted=3246093 lost=4
+90 s: rounds=7315094/10000000 notified=3657637 interrupted=3657457 lost=4
+100 s: rounds=8130840/10000000 notified=4065470 interrupted=4065370 lost=4
+LOST NOTIFICATION in round 8208284: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8293797: W1 threw InterruptedException, W2 still waiting 1s after notify()
+110 s: rounds=8871880/10000000 notified=4436026 interrupted=4435854 lost=6
+LOST NOTIFICATION in round 9448739: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9477472: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9492512: W1 threw InterruptedException, W2 still waiting 1s after notify()
+120 s: rounds=9492512/10000000 notified=4746288 interrupted=4746224 lost=9
+LOST NOTIFICATION in round 9615047: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9623544: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9730830: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9979683: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=17.0.21.1+2-LTS rounds=10000000 notified=5000045 interrupted=4999955 lost=13 seconds=130 roundsPerSecond=76894  <-- forbidden by JLS 17.2.4
+java.version=18.0.2 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=18.0.2+9-FR os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+LOST NOTIFICATION in round 439135: W1 threw InterruptedException, W2 still waiting 1s after notify()
+10 s: rounds=651785/10000000 notified=325968 interrupted=325817 lost=1
+LOST NOTIFICATION in round 1336451: W1 threw InterruptedException, W2 still waiting 1s after notify()
+20 s: rounds=1336451/10000000 notified=668270 interrupted=668181 lost=2
+LOST NOTIFICATION in round 1454862: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1488327: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1506704: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1509821: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1753842: W1 threw InterruptedException, W2 still waiting 1s after notify()
+30 s: rounds=1770948/10000000 notified=885528 interrupted=885420 lost=7
+LOST NOTIFICATION in round 1805426: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1897662: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2072764: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2165129: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2172690: W1 threw InterruptedException, W2 still waiting 1s after notify()
+40 s: rounds=2205427/10000000 notified=1102758 interrupted=1102669 lost=12
+LOST NOTIFICATION in round 2244657: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2309934: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2366121: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2407484: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2422330: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2433825: W1 threw InterruptedException, W2 still waiting 1s after notify()
+50 s: rounds=2537312/10000000 notified=1268718 interrupted=1268594 lost=18
+LOST NOTIFICATION in round 2884104: W1 threw InterruptedException, W2 still waiting 1s after notify()
+60 s: rounds=3268762/10000000 notified=1634446 interrupted=1634316 lost=19
+70 s: rounds=4142257/10000000 notified=2071202 interrupted=2071055 lost=19
+LOST NOTIFICATION in round 4308902: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4339626: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4372244: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4432121: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4583690: W1 threw InterruptedException, W2 still waiting 1s after notify()
+80 s: rounds=4591902/10000000 notified=2295997 interrupted=2295905 lost=24
+LOST NOTIFICATION in round 4607750: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4680993: W1 threw InterruptedException, W2 still waiting 1s after notify()
+90 s: rounds=5241812/10000000 notified=2620971 interrupted=2620841 lost=26
+100 s: rounds=6190256/10000000 notified=3095244 interrupted=3095012 lost=26
+110 s: rounds=6949228/10000000 notified=3474683 interrupted=3474545 lost=26
+LOST NOTIFICATION in round 7332981: W1 threw InterruptedException, W2 still waiting 1s after notify()
+120 s: rounds=7627640/10000000 notified=3813911 interrupted=3813729 lost=27
+130 s: rounds=8386827/10000000 notified=4193479 interrupted=4193348 lost=27
+LOST NOTIFICATION in round 8693668: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8740976: W1 threw InterruptedException, W2 still waiting 1s after notify()
+140 s: rounds=9001684/10000000 notified=4500892 interrupted=4500792 lost=29
+LOST NOTIFICATION in round 9681265: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9691164: W1 threw InterruptedException, W2 still waiting 1s after notify()
+150 s: rounds=9691164/10000000 notified=4845623 interrupted=4845541 lost=31
+LOST NOTIFICATION in round 9742870: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9800572: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9824877: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9872240: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9875868: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9894046: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9895863: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9942208: W1 threw InterruptedException, W2 still waiting 1s after notify()
+161 s: rounds=9942208/10000000 notified=4971145 interrupted=4971063 lost=39
+LOST NOTIFICATION in round 9963972: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=18.0.2+9-FR rounds=10000000 notified=5000031 interrupted=4999969 lost=40 seconds=163 roundsPerSecond=61327  <-- forbidden by JLS 17.2.4
+java.version=19.0.2 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=19.0.2+7-FR os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+LOST NOTIFICATION in round 265519: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 272635: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 389153: W1 threw InterruptedException, W2 still waiting 1s after notify()
+10 s: rounds=579989/10000000 notified=290028 interrupted=289961 lost=3
+LOST NOTIFICATION in round 818852: W1 threw InterruptedException, W2 still waiting 1s after notify()
+20 s: rounds=1329995/10000000 notified=665081 interrupted=664914 lost=4
+30 s: rounds=2095192/10000000 notified=1047627 interrupted=1047565 lost=4
+40 s: rounds=2832386/10000000 notified=1416239 interrupted=1416147 lost=4
+50 s: rounds=3673210/10000000 notified=1836685 interrupted=1836525 lost=4
+LOST NOTIFICATION in round 4192004: W1 threw InterruptedException, W2 still waiting 1s after notify()
+60 s: rounds=4367783/10000000 notified=2183962 interrupted=2183821 lost=5
+70 s: rounds=5160066/10000000 notified=2580108 interrupted=2579958 lost=5
+80 s: rounds=5887582/10000000 notified=2943873 interrupted=2943709 lost=5
+LOST NOTIFICATION in round 5913107: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6042929: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6424147: W1 threw InterruptedException, W2 still waiting 1s after notify()
+90 s: rounds=6424147/10000000 notified=3212110 interrupted=3212037 lost=8
+LOST NOTIFICATION in round 6992850: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7000756: W1 threw InterruptedException, W2 still waiting 1s after notify()
+100 s: rounds=7029340/10000000 notified=3514693 interrupted=3514647 lost=10
+LOST NOTIFICATION in round 7314474: W1 threw InterruptedException, W2 still waiting 1s after notify()
+110 s: rounds=7770060/10000000 notified=3885123 interrupted=3884937 lost=11
+120 s: rounds=8644823/10000000 notified=4322449 interrupted=4322374 lost=11
+130 s: rounds=9398878/10000000 notified=4699507 interrupted=4699371 lost=11
+LOST NOTIFICATION in round 9478392: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=19.0.2+7-FR rounds=10000000 notified=5000022 interrupted=4999978 lost=12 seconds=138 roundsPerSecond=72127  <-- forbidden by JLS 17.2.4
+java.version=20.0.2.1 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=20.0.2.1+10-FR os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=748729/10000000 notified=374437 interrupted=374292 lost=0
+20 s: rounds=1614197/10000000 notified=807163 interrupted=807034 lost=0
+30 s: rounds=2535982/10000000 notified=1268070 interrupted=1267912 lost=0
+40 s: rounds=3291420/10000000 notified=1645758 interrupted=1645662 lost=0
+50 s: rounds=4104607/10000000 notified=2052338 interrupted=2052269 lost=0
+60 s: rounds=4842572/10000000 notified=2421345 interrupted=2421227 lost=0
+70 s: rounds=5641784/10000000 notified=2820937 interrupted=2820847 lost=0
+LOST NOTIFICATION in round 5968657: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6305849: W1 threw InterruptedException, W2 still waiting 1s after notify()
+80 s: rounds=6330828/10000000 notified=3165461 interrupted=3165367 lost=2
+90 s: rounds=7130094/10000000 notified=3565115 interrupted=3564979 lost=2
+LOST NOTIFICATION in round 7469967: W1 threw InterruptedException, W2 still waiting 1s after notify()
+100 s: rounds=7875562/10000000 notified=3937852 interrupted=3937710 lost=3
+110 s: rounds=8742883/10000000 notified=4371490 interrupted=4371393 lost=3
+120 s: rounds=9668426/10000000 notified=4834228 interrupted=4834198 lost=3
+LOST NOTIFICATION in round 9892430: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=20.0.2.1+10-FR rounds=10000000 notified=5000044 interrupted=4999956 lost=4 seconds=124 roundsPerSecond=80013  <-- forbidden by JLS 17.2.4
+java.version=21.0.13.1 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=21.0.13.1+2-LTS os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=878395/10000000 notified=439266 interrupted=439129 lost=0
+LOST NOTIFICATION in round 1109193: W1 threw InterruptedException, W2 still waiting 1s after notify()
+20 s: rounds=1702959/10000000 notified=851525 interrupted=851434 lost=1
+LOST NOTIFICATION in round 2422442: W1 threw InterruptedException, W2 still waiting 1s after notify()
+30 s: rounds=2521974/10000000 notified=1261048 interrupted=1260926 lost=2
+40 s: rounds=3390341/10000000 notified=1695231 interrupted=1695110 lost=2
+50 s: rounds=4237430/10000000 notified=2118784 interrupted=2118646 lost=2
+LOST NOTIFICATION in round 4578103: W1 threw InterruptedException, W2 still waiting 1s after notify()
+60 s: rounds=4983398/10000000 notified=2491745 interrupted=2491653 lost=3
+LOST NOTIFICATION in round 5112889: W1 threw InterruptedException, W2 still waiting 1s after notify()
+70 s: rounds=5743629/10000000 notified=2871889 interrupted=2871740 lost=4
+80 s: rounds=6583331/10000000 notified=3291751 interrupted=3291580 lost=4
+90 s: rounds=7519946/10000000 notified=3760018 interrupted=3759928 lost=4
+LOST NOTIFICATION in round 8080488: W1 threw InterruptedException, W2 still waiting 1s after notify()
+100 s: rounds=8382452/10000000 notified=4191267 interrupted=4191185 lost=5
+LOST NOTIFICATION in round 8516507: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8576287: W1 threw InterruptedException, W2 still waiting 1s after notify()
+110 s: rounds=9156711/10000000 notified=4578400 interrupted=4578311 lost=7
+LOST NOTIFICATION in round 9273141: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9515504: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9688793: W1 threw InterruptedException, W2 still waiting 1s after notify()
+120 s: rounds=9827505/10000000 notified=4913805 interrupted=4913700 lost=10
+LOST NOTIFICATION in round 9832148: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=21.0.13.1+2-LTS rounds=10000000 notified=5000045 interrupted=4999955 lost=11 seconds=122 roundsPerSecond=81412  <-- forbidden by JLS 17.2.4
+java.version=22.0.2 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=22.0.2+9-FR os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=842950/10000000 notified=421533 interrupted=421417 lost=0
+20 s: rounds=1818463/10000000 notified=909299 interrupted=909164 lost=0
+30 s: rounds=2852252/10000000 notified=1426184 interrupted=1426068 lost=0
+40 s: rounds=3760647/10000000 notified=1880369 interrupted=1880278 lost=0
+50 s: rounds=4580892/10000000 notified=2290490 interrupted=2290402 lost=0
+60 s: rounds=5427976/10000000 notified=2714048 interrupted=2713928 lost=0
+70 s: rounds=6291073/10000000 notified=3145565 interrupted=3145508 lost=0
+LOST NOTIFICATION in round 6582076: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6686040: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6704666: W1 threw InterruptedException, W2 still waiting 1s after notify()
+80 s: rounds=6938715/10000000 notified=3469388 interrupted=3469327 lost=3
+LOST NOTIFICATION in round 7352397: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7396559: W1 threw InterruptedException, W2 still waiting 1s after notify()
+90 s: rounds=7615800/10000000 notified=3807984 interrupted=3807816 lost=5
+100 s: rounds=8457626/10000000 notified=4228874 interrupted=4228752 lost=5
+LOST NOTIFICATION in round 8707689: W1 threw InterruptedException, W2 still waiting 1s after notify()
+110 s: rounds=9205047/10000000 notified=4602584 interrupted=4602463 lost=6
+RESULT java.vm.version=22.0.2+9-FR rounds=10000000 notified=5000067 interrupted=4999933 lost=6 seconds=118 roundsPerSecond=84184  <-- forbidden by JLS 17.2.4
+java.version=23.0.2 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=23.0.2+7-FR os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+LOST NOTIFICATION in round 49334: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 681239: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 812844: W1 threw InterruptedException, W2 still waiting 1s after notify()
+10 s: rounds=812844/10000000 notified=406462 interrupted=406382 lost=3
+LOST NOTIFICATION in round 948178: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1493933: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1576164: W1 threw InterruptedException, W2 still waiting 1s after notify()
+21 s: rounds=1576164/10000000 notified=788113 interrupted=788051 lost=6
+31 s: rounds=2629739/10000000 notified=1314912 interrupted=1314827 lost=6
+LOST NOTIFICATION in round 3474525: W1 threw InterruptedException, W2 still waiting 1s after notify()
+41 s: rounds=3573534/10000000 notified=1786812 interrupted=1786722 lost=7
+LOST NOTIFICATION in round 3819448: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4152911: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4300568: W1 threw InterruptedException, W2 still waiting 1s after notify()
+51 s: rounds=4318908/10000000 notified=2159499 interrupted=2159409 lost=10
+LOST NOTIFICATION in round 4395346: W1 threw InterruptedException, W2 still waiting 1s after notify()
+61 s: rounds=5267407/10000000 notified=2633743 interrupted=2633664 lost=11
+LOST NOTIFICATION in round 5432550: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5688510: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5708779: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5712469: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5891488: W1 threw InterruptedException, W2 still waiting 1s after notify()
+72 s: rounds=5891488/10000000 notified=2945781 interrupted=2945707 lost=16
+LOST NOTIFICATION in round 6576790: W1 threw InterruptedException, W2 still waiting 1s after notify()
+82 s: rounds=6855238/10000000 notified=3427660 interrupted=3427578 lost=17
+LOST NOTIFICATION in round 7139881: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7229608: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7260521: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7351892: W1 threw InterruptedException, W2 still waiting 1s after notify()
+92 s: rounds=7493575/10000000 notified=3746827 interrupted=3746748 lost=21
+LOST NOTIFICATION in round 7511353: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7866516: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8062889: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8139923: W1 threw InterruptedException, W2 still waiting 1s after notify()
+102 s: rounds=8139923/10000000 notified=4070001 interrupted=4069922 lost=25
+112 s: rounds=9117923/10000000 notified=4559018 interrupted=4558905 lost=25
+LOST NOTIFICATION in round 9152733: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9807059: W1 threw InterruptedException, W2 still waiting 1s after notify()
+122 s: rounds=9807059/10000000 notified=4903585 interrupted=4903474 lost=27
+LOST NOTIFICATION in round 9927218: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=23.0.2+7-FR rounds=10000000 notified=5000061 interrupted=4999939 lost=28 seconds=125 roundsPerSecond=79603  <-- forbidden by JLS 17.2.4
+java.version=24.0.2 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=24.0.2+12-FR os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+LOST NOTIFICATION in round 225704: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 298860: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 300569: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 319594: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 404551: W1 threw InterruptedException, W2 still waiting 1s after notify()
+10 s: rounds=511529/10000000 notified=255808 interrupted=255721 lost=5
+LOST NOTIFICATION in round 667837: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 749833: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 852184: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 894882: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 895657: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 932553: W1 threw InterruptedException, W2 still waiting 1s after notify()
+20 s: rounds=933644/10000000 notified=466862 interrupted=466782 lost=11
+LOST NOTIFICATION in round 934535: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 935909: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 944047: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 945112: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1024367: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1028883: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1029355: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1031800: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1032256: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1032947: W1 threw InterruptedException, W2 still waiting 1s after notify()
+30 s: rounds=1032947/10000000 notified=516511 interrupted=516436 lost=21
+LOST NOTIFICATION in round 1042786: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1045589: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1048904: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1066808: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1069397: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1275441: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1280244: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1280881: W1 threw InterruptedException, W2 still waiting 1s after notify()
+41 s: rounds=1280881/10000000 notified=640477 interrupted=640404 lost=29
+LOST NOTIFICATION in round 1317089: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1317338: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1321965: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1344538: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1375710: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1380255: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1417674: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1604598: W1 threw InterruptedException, W2 still waiting 1s after notify()
+52 s: rounds=1604598/10000000 notified=802338 interrupted=802260 lost=37
+LOST NOTIFICATION in round 1665358: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1679629: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1722322: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1727794: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1728086: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1984894: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 1985782: W1 threw InterruptedException, W2 still waiting 1s after notify()
+62 s: rounds=1985782/10000000 notified=992931 interrupted=992851 lost=44
+LOST NOTIFICATION in round 2026571: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2030911: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2149523: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2176177: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2391932: W1 threw InterruptedException, W2 still waiting 1s after notify()
+72 s: rounds=2530144/10000000 notified=1265119 interrupted=1265025 lost=49
+LOST NOTIFICATION in round 2689596: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2691865: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2694149: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 2731197: W1 threw InterruptedException, W2 still waiting 1s after notify()
+82 s: rounds=3160867/10000000 notified=1580480 interrupted=1580387 lost=53
+LOST NOTIFICATION in round 3202789: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3216372: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3306534: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3316663: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3375573: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3378451: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3382834: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3394036: W1 threw InterruptedException, W2 still waiting 1s after notify()
+93 s: rounds=3394036/10000000 notified=1697057 interrupted=1696979 lost=61
+LOST NOTIFICATION in round 3424138: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3435366: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3502865: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3512694: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3513241: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3673944: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3675616: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3679157: W1 threw InterruptedException, W2 still waiting 1s after notify()
+103 s: rounds=3679157/10000000 notified=1839619 interrupted=1839538 lost=69
+LOST NOTIFICATION in round 3767831: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3816429: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3829079: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3833989: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3890902: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 3904018: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4096869: W1 threw InterruptedException, W2 still waiting 1s after notify()
+114 s: rounds=4096869/10000000 notified=2048476 interrupted=2048393 lost=76
+LOST NOTIFICATION in round 4284082: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4573489: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4611472: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4615251: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4692597: W1 threw InterruptedException, W2 still waiting 1s after notify()
+125 s: rounds=4692597/10000000 notified=2346342 interrupted=2346255 lost=81
+LOST NOTIFICATION in round 4750680: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4790324: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4795543: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4827417: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 4920100: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5137381: W1 threw InterruptedException, W2 still waiting 1s after notify()
+135 s: rounds=5137381/10000000 notified=2568730 interrupted=2568651 lost=87
+LOST NOTIFICATION in round 5223083: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5235246: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5257079: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5477385: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5547991: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5639888: W1 threw InterruptedException, W2 still waiting 1s after notify()
+145 s: rounds=5639888/10000000 notified=2819986 interrupted=2819902 lost=93
+LOST NOTIFICATION in round 5775991: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5790350: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5891455: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5894080: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5897273: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5904935: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 5907318: W1 threw InterruptedException, W2 still waiting 1s after notify()
+155 s: rounds=5964580/10000000 notified=2982333 interrupted=2982247 lost=100
+LOST NOTIFICATION in round 6084327: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6176690: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6196601: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6199368: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6200435: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6212223: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6278271: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6288723: W1 threw InterruptedException, W2 still waiting 1s after notify()
+166 s: rounds=6288723/10000000 notified=3144401 interrupted=3144322 lost=108
+LOST NOTIFICATION in round 6290709: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6292251: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6412477: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6537569: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6597803: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6684688: W1 threw InterruptedException, W2 still waiting 1s after notify()
+176 s: rounds=6731052/10000000 notified=3365565 interrupted=3365487 lost=114
+LOST NOTIFICATION in round 6771113: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6891539: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 6895211: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7188298: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7192547: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7204755: W1 threw InterruptedException, W2 still waiting 1s after notify()
+187 s: rounds=7204755/10000000 notified=3602417 interrupted=3602338 lost=120
+LOST NOTIFICATION in round 7209251: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7210239: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7211643: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7239825: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7264127: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7280534: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7283577: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7284239: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7285801: W1 threw InterruptedException, W2 still waiting 1s after notify()
+197 s: rounds=7312764/10000000 notified=3656425 interrupted=3656339 lost=129
+LOST NOTIFICATION in round 7767676: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7769366: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7993203: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 7997319: W1 threw InterruptedException, W2 still waiting 1s after notify()
+207 s: rounds=7997319/10000000 notified=3998699 interrupted=3998620 lost=133
+LOST NOTIFICATION in round 8018701: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8020712: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8021844: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8144735: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8148442: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8222830: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8223838: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8298320: W1 threw InterruptedException, W2 still waiting 1s after notify()
+218 s: rounds=8298320/10000000 notified=4149205 interrupted=4149115 lost=141
+LOST NOTIFICATION in round 8333297: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8355676: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8364203: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8454361: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8517820: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8563449: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8607797: W1 threw InterruptedException, W2 still waiting 1s after notify()
+228 s: rounds=8619718/10000000 notified=4309900 interrupted=4309818 lost=148
+LOST NOTIFICATION in round 8685346: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 8872934: W1 threw InterruptedException, W2 still waiting 1s after notify()
+238 s: rounds=9486666/10000000 notified=4743377 interrupted=4743289 lost=150
+LOST NOTIFICATION in round 9693207: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9706958: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9807026: W1 threw InterruptedException, W2 still waiting 1s after notify()
+LOST NOTIFICATION in round 9951262: W1 threw InterruptedException, W2 still waiting 1s after notify()
+RESULT java.vm.version=24.0.2+12-FR rounds=10000000 notified=5000043 interrupted=4999957 lost=154 seconds=246 roundsPerSecond=40491  <-- forbidden by JLS 17.2.4
+java.version=25.0.1 java.vendor=Oracle Corporation java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=25.0.1+8-27 os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=987625/10000000 notified=493875 interrupted=493750 lost=0
+20 s: rounds=1917977/10000000 notified=959048 interrupted=958929 lost=0
+30 s: rounds=2851696/10000000 notified=1425893 interrupted=1425803 lost=0
+40 s: rounds=3900972/10000000 notified=1950534 interrupted=1950438 lost=0
+50 s: rounds=4912845/10000000 notified=2456456 interrupted=2456389 lost=0
+60 s: rounds=5835371/10000000 notified=2917756 interrupted=2917615 lost=0
+70 s: rounds=6754235/10000000 notified=3377161 interrupted=3377074 lost=0
+80 s: rounds=7778475/10000000 notified=3889280 interrupted=3889195 lost=0
+90 s: rounds=8813905/10000000 notified=4406981 interrupted=4406924 lost=0
+100 s: rounds=9848140/10000000 notified=4924115 interrupted=4924025 lost=0
+RESULT java.vm.version=25.0.1+8-27 rounds=10000000 notified=5000062 interrupted=4999938 lost=0 seconds=101 roundsPerSecond=98381
+java.version=25.0.5.1 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=25.0.5.1+2-LTS os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=885891/10000000 notified=442975 interrupted=442916 lost=0
+20 s: rounds=1818595/10000000 notified=909344 interrupted=909251 lost=0
+30 s: rounds=2865444/10000000 notified=1432763 interrupted=1432681 lost=0
+40 s: rounds=3893450/10000000 notified=1946797 interrupted=1946653 lost=0
+50 s: rounds=4817111/10000000 notified=2408598 interrupted=2408513 lost=0
+60 s: rounds=5751147/10000000 notified=2875663 interrupted=2875484 lost=0
+70 s: rounds=6658331/10000000 notified=3329208 interrupted=3329123 lost=0
+80 s: rounds=7567389/10000000 notified=3783767 interrupted=3783622 lost=0
+90 s: rounds=8432776/10000000 notified=4216468 interrupted=4216308 lost=0
+100 s: rounds=9258352/10000000 notified=4629284 interrupted=4629068 lost=0
+RESULT java.vm.version=25.0.5.1+2-LTS rounds=10000000 notified=5000070 interrupted=4999930 lost=0 seconds=108 roundsPerSecond=92396
+java.version=26.0.2.1 java.vendor=Amazon.com Inc. java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=26.0.2.1+11-FR os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=910028/10000000 notified=455079 interrupted=454949 lost=0
+20 s: rounds=1843018/10000000 notified=921568 interrupted=921450 lost=0
+30 s: rounds=2772361/10000000 notified=1386242 interrupted=1386119 lost=0
+40 s: rounds=3695092/10000000 notified=1847626 interrupted=1847466 lost=0
+50 s: rounds=4618475/10000000 notified=2309299 interrupted=2309176 lost=0
+60 s: rounds=5603381/10000000 notified=2801774 interrupted=2801607 lost=0
+70 s: rounds=6527141/10000000 notified=3263651 interrupted=3263490 lost=0
+80 s: rounds=7568590/10000000 notified=3784338 interrupted=3784252 lost=0
+90 s: rounds=8598966/10000000 notified=4299556 interrupted=4299410 lost=0
+100 s: rounds=9574142/10000000 notified=4787129 interrupted=4787013 lost=0
+RESULT java.vm.version=26.0.2.1+11-FR rounds=10000000 notified=5000059 interrupted=4999941 lost=0 seconds=104 roundsPerSecond=95596
+java.version=27.0.1.0.3 java.vendor=Oracle Corporation java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=27.0.1.0.3+1-2 os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=690379/10000000 notified=345282 interrupted=345097 lost=0
+20 s: rounds=1391092/10000000 notified=695623 interrupted=695469 lost=0
+30 s: rounds=2072144/10000000 notified=1036097 interrupted=1036047 lost=0
+40 s: rounds=2767961/10000000 notified=1384046 interrupted=1383915 lost=0
+50 s: rounds=3477259/10000000 notified=1738671 interrupted=1738588 lost=0
+60 s: rounds=4193705/10000000 notified=2096916 interrupted=2096789 lost=0
+70 s: rounds=4911677/10000000 notified=2455885 interrupted=2455792 lost=0
+80 s: rounds=5638593/10000000 notified=2819329 interrupted=2819264 lost=0
+90 s: rounds=6352097/10000000 notified=3176136 interrupted=3175961 lost=0
+100 s: rounds=7035447/10000000 notified=3517795 interrupted=3517652 lost=0
+110 s: rounds=7746068/10000000 notified=3873091 interrupted=3872977 lost=0
+120 s: rounds=8454256/10000000 notified=4227187 interrupted=4227069 lost=0
+130 s: rounds=9181338/10000000 notified=4590719 interrupted=4590619 lost=0
+140 s: rounds=9873811/10000000 notified=4936981 interrupted=4936830 lost=0
+RESULT java.vm.version=27.0.1.0.3+1-2 rounds=10000000 notified=5000083 interrupted=4999917 lost=0 seconds=141 roundsPerSecond=70551
+java.version=28-ea java.vendor=Oracle Corporation java.vm.name=OpenJDK 64-Bit Server VM java.vm.version=28-ea+23-1886 os.arch=amd64 target=10000000 latchClass=LatchSynchronized
+10 s: rounds=705473/10000000 notified=352772 interrupted=352701 lost=0
+20 s: rounds=1403126/10000000 notified=701639 interrupted=701487 lost=0
+30 s: rounds=2105428/10000000 notified=1052792 interrupted=1052636 lost=0
+40 s: rounds=2794177/10000000 notified=1397160 interrupted=1397017 lost=0
+50 s: rounds=3525323/10000000 notified=1762723 interrupted=1762600 lost=0
+60 s: rounds=4230678/10000000 notified=2115407 interrupted=2115271 lost=0
+70 s: rounds=4960383/10000000 notified=2480239 interrupted=2480144 lost=0
+80 s: rounds=5689474/10000000 notified=2844810 interrupted=2844664 lost=0
+90 s: rounds=6428885/10000000 notified=3214518 interrupted=3214367 lost=0
+100 s: rounds=7137591/10000000 notified=3568878 interrupted=3568713 lost=0
+110 s: rounds=7857283/10000000 notified=3928687 interrupted=3928596 lost=0
+120 s: rounds=8597552/10000000 notified=4298812 interrupted=4298740 lost=0
+130 s: rounds=9284358/10000000 notified=4642256 interrupted=4642102 lost=0
+140 s: rounds=9984750/10000000 notified=4992400 interrupted=4992350 lost=0
+RESULT java.vm.version=28-ea+23-1886 rounds=10000000 notified=5000041 interrupted=4999959 lost=0 seconds=140 roundsPerSecond=71326

@@ -342,5 +342,6 @@
         <module>issue337</module>
         <module>issue338</module>
         <module>issue339</module>
+        <module>issue340</module>
     </modules>
 </project>
